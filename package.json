@@ -1,0 +1,16 @@
+{
+  "name": "button-namer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node tools/build.mjs && node tools/build-crawl.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1"
+  }
+}

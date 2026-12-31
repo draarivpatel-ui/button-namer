@@ -1,0 +1,51 @@
+{
+ "controls": 210,
+ "sites": 101,
+ "withAnswer": 151,
+ "words alone": {
+  "spoke": 94,
+  "right": 90,
+  "range95": [
+   0.895642004129686,
+   0.9833297215984297
+  ],
+  "named": 0.5960264900662252,
+  "withoutSocial": {
+   "spoke": 24,
+   "right": 21
+  }
+ },
+ "drawing alone": {
+  "spoke": 25,
+  "right": 25,
+  "range95": [
+   0.8668035060468212,
+   1
+  ],
+  "named": 0.16556291390728478,
+  "withoutSocial": {
+   "spoke": 25,
+   "right": 25
+  }
+ },
+ "both together": {
+  "spoke": 103,
+  "right": 100,
+  "range95": [
+   0.9178402543112528,
+   0.9900458125391128
+  ],
+  "named": 0.6622516556291391,
+  "withoutSocial": {
+   "spoke": 32,
+   "right": 30
+  }
+ },
+ "text": [
+  "210 unnamed controls on 101 sites read by hand; 151 have a name we could give, the others are logos, photos or unclear and should stay silent",
+  "words alone: spoke 94, right 90 (95.7%, range 89.6 to 98.3), found 59.6% of the ones with an answer; without social links 21 of 24",
+  "drawing alone: spoke 25, right 25 (100.0%, range 86.7 to 100.0), found 16.6% of the ones with an answer; without social links 25 of 25",
+  "both together: spoke 103, right 100 (97.1%, range 91.8 to 99.0), found 66.2% of the ones with an answer; without social links 30 of 32",
+  "  wrong: Home (read as nothing); Favorite (read as like); WhatsApp (read as support/chat)"
+ ]
+}

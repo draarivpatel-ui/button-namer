@@ -1,0 +1,2 @@
+// Installs a learned rule: node tools/set-policy.mjs learned.json   -> src/policy.json (shipped) and docs/policies.json (the two single methods)
+import fs from 'node:fs'; const { 'both together': both, ...rest } = JSON.parse(fs.readFileSync(process.argv[2])); fs.writeFileSync('src/policy.json', JSON.stringify(both)); fs.writeFileSync('docs/policies.json', JSON.stringify(rest)); console.log('threshold', both.t);

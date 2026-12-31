@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-31",
+ "machine": "Apple M1",
+ "load": 11.1142578125,
+ "how": "pasted",
+ "script": "987fc92a70298b2b2a0aee2c838932f8a542fd33dbd1b74f8439c057602e79a0",
+ "firstSite": 213,
+ "nextSite": 300,
+ "tried": 87,
+ "pages": 48,
+ "elements": [
+  759,
+  2062
+ ],
+ "wholePageWorkMs": {
+  "median": 14.4,
+  "p95": 268.7
+ },
+ "firstPassNotDoneIn12s": 0,
+ "firstPassMs": {
+  "median": 127.6,
+  "p95": 1481.2
+ },
+ "longestPauseMs": {
+  "median": 6.3,
+  "p95": 58.7
+ },
+ "workInNext3sMs": {
+  "median": 0,
+  "p95": 7.1
+ },
+ "pagesWithUnnamed": 15,
+ "unnamed": 143,
+ "named": 30,
+ "notSure": 27,
+ "notSeen": 86,
+ "closedShadow": 1,
+ "otherSiteFrames": 30,
+ "marksLeftAfterStop": 0
+}

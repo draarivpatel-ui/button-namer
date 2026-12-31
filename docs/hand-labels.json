@@ -1,0 +1,147 @@
+{
+ "choose lists for*": [
+  "favorite",
+  "bookmark",
+  "save"
+ ],
+ "locate me": [
+  "location"
+ ],
+ "scroll to explore": [
+  "down"
+ ],
+ "en": [
+  "language"
+ ],
+ "eng esp": [
+  "language"
+ ],
+ "united states usd": [
+  "language"
+ ],
+ "x": [
+  "close"
+ ],
+ "dansk": [
+  "language"
+ ],
+ "deutsch": [
+  "language"
+ ],
+ "espanol": [
+  "language"
+ ],
+ "francais": [
+  "language"
+ ],
+ "portugese": [
+  "language"
+ ],
+ "russian": [
+  "language"
+ ],
+ "georgian": [
+  "language"
+ ],
+ "switch to german": [
+  "language"
+ ],
+ "united states us": [
+  "language"
+ ],
+ "localization": [
+  "language"
+ ],
+ "regions": [
+  "language"
+ ],
+ "scroll down": [
+  "down"
+ ],
+ "scroll stories down": [
+  "down"
+ ],
+ "scroll to hosting plans": [
+  "down"
+ ],
+ "couper le son": [
+  "mute"
+ ],
+ "ecouter": [
+  "play",
+  "sound"
+ ],
+ "ajouter aux favoris": [
+  "favorite"
+ ],
+ "merkliste": [
+  "bookmark",
+  "favorite"
+ ],
+ "profilbild": [
+  "account"
+ ],
+ "bezaras": [
+  "close"
+ ],
+ "lainnya": [
+  "more"
+ ],
+ "kereso lenyitasa": [
+  "search"
+ ],
+ "maps": [
+  "map"
+ ],
+ "what are you looking for": [
+  "search"
+ ],
+ "i m looking for": [
+  "search"
+ ],
+ "show searchbox": [
+  "search"
+ ],
+ "open searchbox": [
+  "search"
+ ],
+ "page translations": [
+  "language"
+ ],
+ "open webchat": [
+  "chat"
+ ],
+ "open chatbot": [
+  "chat"
+ ],
+ "tutup pop up": [
+  "close"
+ ],
+ "uzenet bezarasa": [
+  "close"
+ ],
+ "nachste meldung": [
+  "next"
+ ],
+ "paket berikutnya": [
+  "next"
+ ],
+ "paket sebelumnya": [
+  "previous"
+ ],
+ "fomenu": [
+  "menu"
+ ],
+ "akadalymentesitett verzio": [
+  "accessibility"
+ ],
+ "hoher kontrast": [
+  "accessibility"
+ ],
+ "jadiasn kembali ke beranda": [
+  "home"
+ ],
+ "i don t like this track*": [
+  "dislike"
+ ]
+}

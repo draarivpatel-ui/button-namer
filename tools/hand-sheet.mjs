@@ -1,0 +1,11 @@
+// Numbered pictures for reading by hand, WITHOUT any guess on them. node tools/hand-sheet.mjs part named|unnamed count out-prefix   (sealed: copy out-prefix.json to docs/v2/unnamed-sheet.json, the record of what was on the sheet)
+import fs from 'node:fs'; import { createCanvas, loadImage } from '@napi-rs/canvas'; import { load } from './real.mjs'; import { SIDE } from '../src/mask.js';
+const [, , part, kind, count, pre] = process.argv, R = load(part, { named: kind === 'named', step: 'read' }).filter(r => r.en && (r.shot || r.ink) && r.rect[2] > 1); let s = 99; const rnd = () => (s = (s * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff;
+for (let i = R.length - 1; i > 0; i--) { const j = rnd() * (i + 1) | 0;[R[i], R[j]] = [R[j], R[i]]; }
+const per = {}, pick = R.filter(r => (per[r.site] = (per[r.site] || 0) + 1) <= 4).slice(0, +count), cols = 10, W = 150, H = 110, page = 70;
+for (let pg = 0; pg * page < pick.length; pg++) {
+  const L = pick.slice(pg * page, (pg + 1) * page), c = createCanvas(cols * W, Math.ceil(L.length / cols) * H), x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height);
+  for (const [i, r] of L.entries()) { const X = i % cols * W, Y = (i / cols | 0) * H; x.strokeStyle = '#ccc'; x.strokeRect(X, Y, W, H); if (r.shot) x.drawImage(await loadImage(Buffer.from(r.shot, 'base64')), X + 3, Y + 3, 72, 72); if (r.ink) { const t = createCanvas(SIDE, SIDE), q = t.getContext('2d'), im = q.createImageData(SIDE, SIDE); r.ink.forEach((v, k) => { im.data.set([v, v, v, 255], k * 4); }); q.putImageData(im, 0, 0); x.drawImage(t, X + 78, Y + 3, 68, 68); } x.fillStyle = '#c00'; x.font = 'bold 11px Arial'; x.fillText(String(pg * page + i), X + 4, Y + 88); x.fillStyle = '#000'; x.font = '10px Arial'; x.fillText((r.name || (r.clues.path || r.clues.href || r.tag)).slice(0, 24), X + 26, Y + 88); x.fillStyle = '#06c'; x.fillText((r.name ? r.name.slice(24, 50) : (r.clues.host || '').slice(0, 24)), X + 4, Y + 102); }
+  fs.writeFileSync(`${pre}-${pg}.png`, c.toBuffer('image/png'));
+}
+fs.writeFileSync(`${pre}.json`, JSON.stringify(pick.map((r, i) => ({ i, site: r.site, name: r.name, host: r.clues.host, path: r.clues.path, key: r.site + '|' + r.i })))); console.log(R.length, 'available,', pick.length, 'drawn');

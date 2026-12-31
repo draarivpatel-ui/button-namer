@@ -1,0 +1,291 @@
+{
+ "part": "test",
+ "tried": 1896,
+ "opened": 1070,
+ "fails": {
+  "ERR_SOCKET_NOT_CONNECTED": 2,
+  "http-403": 263,
+  "filtered": 80,
+  "no-address": 233,
+  "ERR_NAME_NOT_RESOLVED": 5,
+  "ERR_CONNECTION_REFUSED": 23,
+  "timeout": 71,
+  "http-401": 1,
+  "ERR_CERT_COMMON_NAME_INVALID": 30,
+  "page.evaluate: RangeError: Maximum call stack size exceeded": 2,
+  "http-405": 3,
+  "http-502": 2,
+  "ERR_ADDRESS_UNREACHABLE": 4,
+  "http-404": 22,
+  "ERR_CERT_AUTHORITY_INVALID": 12,
+  "ERR_HTTP2_PROTOCOL_ERROR": 12,
+  "ERR_CONNECTION_RESET": 8,
+  "ERR_SSL_UNRECOGNIZED_NAME_ALERT": 4,
+  "http-428": 1,
+  "http-503": 4,
+  "page.evaluate: Target page, context or browser has been closed": 3,
+  "http-412": 2,
+  "http-500": 4,
+  "ERR_SSL_VERSION_OR_CIPHER_MISMATCH": 3,
+  "http-429": 4,
+  "http-525": 2,
+  "ERR_SSL_PROTOCOL_ERROR": 4,
+  "http-522": 3,
+  "ERR_ABORTED": 1,
+  "ERR_TOO_MANY_REDIRECTS": 2,
+  "ERR_CERT_DATE_INVALID": 2,
+  "collect-timeout": 3,
+  "http-451": 1,
+  "http-400": 1,
+  "http-418": 2,
+  "ERR_CONNECTION_CLOSED": 2,
+  "page.evaluate: TypeError: Cannot read properties of undefined (reading 'includes": 2,
+  "ERR_EMPTY_RESPONSE": 1,
+  "http-419": 1,
+  "page.evaluate: TypeError: byName.has is not a function": 1
+ },
+ "groups": {
+  "English pages": {
+   "controls": 4496,
+   "sites": 548,
+   "notDrawn": 227,
+   "words, always guessing": {
+    "spoke": 3214,
+    "right": 2747,
+    "precision": 0.8546981953951462,
+    "range95": [
+     0.8420910718317796,
+     0.8664584105293162
+    ],
+    "coverage": 0.7148576512455516
+   },
+   "words alone": {
+    "spoke": 1815,
+    "right": 1716,
+    "precision": 0.9454545454545454,
+    "range95": [
+     0.9340347913217933,
+     0.9549925984190175
+    ],
+    "coverage": 0.40369217081850534
+   },
+   "drawing alone": {
+    "spoke": 261,
+    "right": 251,
+    "precision": 0.9616858237547893,
+    "range95": [
+     0.9309200343796037,
+     0.9790578542904542
+    ],
+    "coverage": 0.058051601423487545
+   },
+   "both together": {
+    "spoke": 2868,
+    "right": 2696,
+    "precision": 0.9400278940027894,
+    "range95": [
+     0.9307353317922163,
+     0.9481432247409851
+    ],
+    "coverage": 0.6379003558718861
+   }
+  },
+  "English pages, no social links": {
+   "controls": 3063,
+   "sites": 517,
+   "notDrawn": 140,
+   "words, always guessing": {
+    "spoke": 1781,
+    "right": 1391,
+    "precision": 0.781021897810219,
+    "range95": [
+     0.761221343792063,
+     0.799612738067078
+    ],
+    "coverage": 0.5814560888018283
+   },
+   "words alone": {
+    "spoke": 382,
+    "right": 360,
+    "precision": 0.9424083769633508,
+    "range95": [
+     0.9143437959208636,
+     0.9616633531268286
+    ],
+    "coverage": 0.1247143323539014
+   },
+   "drawing alone": {
+    "spoke": 261,
+    "right": 251,
+    "precision": 0.9616858237547893,
+    "range95": [
+     0.9309200343796037,
+     0.9790578542904542
+    ],
+    "coverage": 0.08521057786483839
+   },
+   "both together": {
+    "spoke": 1435,
+    "right": 1340,
+    "precision": 0.9337979094076655,
+    "range95": [
+     0.9197402991992903,
+     0.9455391033423097
+    ],
+    "coverage": 0.4684949396016977
+   }
+  },
+  "English pages, code gives no words": {
+   "controls": 1282,
+   "sites": 281,
+   "notDrawn": 0,
+   "words, always guessing": {
+    "spoke": 0,
+    "right": 0,
+    "precision": null,
+    "range95": [
+     0,
+     1
+    ],
+    "coverage": 0
+   },
+   "words alone": {
+    "spoke": 0,
+    "right": 0,
+    "precision": null,
+    "range95": [
+     0,
+     1
+    ],
+    "coverage": 0
+   },
+   "drawing alone": {
+    "spoke": 33,
+    "right": 33,
+    "precision": 1,
+    "range95": [
+     0.8957265699643882,
+     1
+    ],
+    "coverage": 0.02574102964118565
+   },
+   "both together": {
+    "spoke": 169,
+    "right": 154,
+    "precision": 0.9112426035502958,
+    "range95": [
+     0.8587296481002276,
+     0.9454748952504471
+    ],
+    "coverage": 0.13182527301092042
+   }
+  },
+  "phone size, English": {
+   "controls": 1664,
+   "sites": 183,
+   "notDrawn": 52,
+   "words, always guessing": {
+    "spoke": 1177,
+    "right": 967,
+    "precision": 0.8215802888700084,
+    "range95": [
+     0.7986713659714215,
+     0.842396834877871
+    ],
+    "coverage": 0.7073317307692307
+   },
+   "words alone": {
+    "spoke": 581,
+    "right": 509,
+    "precision": 0.8760757314974182,
+    "range95": [
+     0.8467868286620155,
+     0.9004240400586774
+    ],
+    "coverage": 0.34915865384615385
+   },
+   "drawing alone": {
+    "spoke": 84,
+    "right": 81,
+    "precision": 0.9642857142857143,
+    "range95": [
+     0.9001814156789331,
+     0.987780552226934
+    ],
+    "coverage": 0.05048076923076923
+   },
+   "both together": {
+    "spoke": 1039,
+    "right": 940,
+    "precision": 0.904716073147257,
+    "range95": [
+     0.8853427185466117,
+     0.9211076570425477
+    ],
+    "coverage": 0.6243990384615384
+   }
+  },
+  "other languages": {
+   "controls": 2422,
+   "sites": 262,
+   "notDrawn": 167,
+   "words, always guessing": {
+    "spoke": 1491,
+    "right": 706,
+    "precision": 0.47350771294433264,
+    "range95": [
+     0.4482641960860779,
+     0.498887395092546
+    ],
+    "coverage": 0.615606936416185
+   },
+   "words alone": {
+    "spoke": 643,
+    "right": 526,
+    "precision": 0.8180404354587869,
+    "range95": [
+     0.786359118296394,
+     0.8459440607199215
+    ],
+    "coverage": 0.26548307184145337
+   },
+   "drawing alone": {
+    "spoke": 122,
+    "right": 27,
+    "precision": 0.22131147540983606,
+    "range95": [
+     0.15679013737498695,
+     0.3028480109003051
+    ],
+    "coverage": 0.05037159372419488
+   },
+   "both together": {
+    "spoke": 1143,
+    "right": 670,
+    "precision": 0.5861767279090113,
+    "range95": [
+     0.5573812669103992,
+     0.6143948528257525
+    ],
+    "coverage": 0.4719240297274979
+   }
+  }
+ },
+ "nameReader": {
+  "missedName": 12,
+  "leftAlone": 498
+ },
+ "neither": 994,
+ "siteAverage": 0.947703780264334,
+ "unnamed": {
+  "controls": 909,
+  "named": 453
+ },
+ "pages": {
+  "visible": 123398,
+  "unnamed": 3813,
+  "withUnnamed": 440,
+  "closed": 23,
+  "frames": 3656
+ }
+}

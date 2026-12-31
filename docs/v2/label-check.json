@@ -1,0 +1,1502 @@
+[
+  {
+    "i": 0,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 1,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 2,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 3,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 4,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 5,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 6,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 7,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 8,
+    "is": "double",
+    "why": "arrow from square can mean share or export"
+  },
+  {
+    "i": 9,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 10,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 11,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 12,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 13,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 14,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 15,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 16,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 17,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 18,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 19,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 20,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 21,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 22,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 23,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 24,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 25,
+    "is": "double",
+    "why": "shopping bag can mean bag or cart"
+  },
+  {
+    "i": 26,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 27,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 28,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 29,
+    "is": "double",
+    "why": "loop arrows can mean repeat or transfer"
+  },
+  {
+    "i": 30,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 31,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 32,
+    "is": "double",
+    "why": "lines with knob suggest menu or settings"
+  },
+  {
+    "i": 33,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 34,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 35,
+    "is": "double",
+    "why": "four tiles can suggest grid or directions"
+  },
+  {
+    "i": 36,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 37,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 38,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 39,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 40,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 41,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 42,
+    "is": "wrong",
+    "why": "padlock shape, not a cart"
+  },
+  {
+    "i": 43,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 44,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 45,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 46,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 47,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 48,
+    "is": "double",
+    "why": "headphones can mean support or audio"
+  },
+  {
+    "i": 49,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 50,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 51,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 52,
+    "is": "double",
+    "why": "clipboard arrow can mean copy or paste"
+  },
+  {
+    "i": 53,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 54,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 55,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 56,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 57,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 58,
+    "is": "double",
+    "why": "outward arrow can mean new window or share"
+  },
+  {
+    "i": 59,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 60,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 61,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 62,
+    "is": "double",
+    "why": "looping arrow can mean repeat or rotate"
+  },
+  {
+    "i": 63,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 64,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 65,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 66,
+    "is": "double",
+    "why": "video camera can mean camera or video"
+  },
+  {
+    "i": 67,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 68,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 69,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 70,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 71,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 72,
+    "is": "double",
+    "why": "curved right arrow can mean redo or forward"
+  },
+  {
+    "i": 73,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 74,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 75,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 76,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 77,
+    "is": "wrong",
+    "why": "tiled list, not RSS"
+  },
+  {
+    "i": 78,
+    "is": "wrong",
+    "why": "rising chart, not an up button"
+  },
+  {
+    "i": 79,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 80,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 81,
+    "is": "double",
+    "why": "up arrow from tray can mean upload or share"
+  },
+  {
+    "i": 82,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 83,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 84,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 85,
+    "is": "double",
+    "why": "checked document can mean save or complete"
+  },
+  {
+    "i": 86,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 87,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 88,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 89,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 90,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 91,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 92,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 93,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 94,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 95,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 96,
+    "is": "double",
+    "why": "curved left arrow can mean reply or undo"
+  },
+  {
+    "i": 97,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 98,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 99,
+    "is": "wrong",
+    "why": "zigzag in circle, not expand"
+  },
+  {
+    "i": 100,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 101,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 102,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 103,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 104,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 105,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 106,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 107,
+    "is": "double",
+    "why": "circular backward arrow can mean undo or refresh"
+  },
+  {
+    "i": 108,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 109,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 110,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 111,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 112,
+    "is": "double",
+    "why": "headphones can mean support or audio"
+  },
+  {
+    "i": 113,
+    "is": "wrong",
+    "why": "overlapping squares, no remove meaning"
+  },
+  {
+    "i": 114,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 115,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 116,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 117,
+    "is": "wrong",
+    "why": "zoom in magnifier, not full screen"
+  },
+  {
+    "i": 118,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 119,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 120,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 121,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 122,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 123,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 124,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 125,
+    "is": "double",
+    "why": "box with up arrow can mean share or upload"
+  },
+  {
+    "i": 126,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 127,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 128,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 129,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 130,
+    "is": "double",
+    "why": "curved left arrow can mean reply or back"
+  },
+  {
+    "i": 131,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 132,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 133,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 134,
+    "is": "double",
+    "why": "NEW badge can mean new or add"
+  },
+  {
+    "i": 135,
+    "is": "wrong",
+    "why": "sun behind cloud means weather, not light mode"
+  },
+  {
+    "i": 136,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 137,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 138,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 139,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 140,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 141,
+    "is": "double",
+    "why": "basket can mean basket or cart"
+  },
+  {
+    "i": 142,
+    "is": "double",
+    "why": "headphones can mean support or audio"
+  },
+  {
+    "i": 143,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 144,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 145,
+    "is": "double",
+    "why": "abstract vehicle can mean delivery or document"
+  },
+  {
+    "i": 146,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 147,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 148,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 149,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 150,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 151,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 152,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 153,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 154,
+    "is": "double",
+    "why": "shopping bag can mean bag or cart"
+  },
+  {
+    "i": 155,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 156,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 157,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 158,
+    "is": "wrong",
+    "why": "overlapping rectangles, not people"
+  },
+  {
+    "i": 159,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 160,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 161,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 162,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 163,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 164,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 165,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 166,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 167,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 168,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 169,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 170,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 171,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 172,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 173,
+    "is": "double",
+    "why": "headphones can mean support or audio"
+  },
+  {
+    "i": 174,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 175,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 176,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 177,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 178,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 179,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 180,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 181,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 182,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 183,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 184,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 185,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 186,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 187,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 188,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 189,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 190,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 191,
+    "is": "double",
+    "why": "half dark circle can mean dark mode or contrast"
+  },
+  {
+    "i": 192,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 193,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 194,
+    "is": "double",
+    "why": "up chevron with bar can mean up or upload"
+  },
+  {
+    "i": 195,
+    "is": "double",
+    "why": "abstract disk can mean save or storage"
+  },
+  {
+    "i": 196,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 197,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 198,
+    "is": "wrong",
+    "why": "six dot app grid, not more options"
+  },
+  {
+    "i": 199,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 200,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 201,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 202,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 203,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 204,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 205,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 206,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 207,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 208,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 209,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 210,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 211,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 212,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 213,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 214,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 215,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 216,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 217,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 218,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 219,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 220,
+    "is": "wrong",
+    "why": "moon behind cloud means night weather"
+  },
+  {
+    "i": 221,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 222,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 223,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 224,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 225,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 226,
+    "is": "double",
+    "why": "circular arrow with diamond can mean refresh or rotate"
+  },
+  {
+    "i": 227,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 228,
+    "is": "double",
+    "why": "pen writing marks can mean edit or sign"
+  },
+  {
+    "i": 229,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 230,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 231,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 232,
+    "is": "double",
+    "why": "shopping bag can mean bag or cart"
+  },
+  {
+    "i": 233,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 234,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 235,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 236,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 237,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 238,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 239,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 240,
+    "is": "wrong",
+    "why": "house with circular arrows, not edit"
+  },
+  {
+    "i": 241,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 242,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 243,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 244,
+    "is": "double",
+    "why": "up arrow from line can mean upload or share"
+  },
+  {
+    "i": 245,
+    "is": "wrong",
+    "why": "target grid, not close"
+  },
+  {
+    "i": 246,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 247,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 248,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 249,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 250,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 251,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 252,
+    "is": "double",
+    "why": "curved left arrow can mean reply or undo"
+  },
+  {
+    "i": 253,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 254,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 255,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 256,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 257,
+    "is": "double",
+    "why": "single loop arrow can mean repeat or replay"
+  },
+  {
+    "i": 258,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 259,
+    "is": "wrong",
+    "why": "sparkler, not a gift"
+  },
+  {
+    "i": 260,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 261,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 262,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 263,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 264,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 265,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 266,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 267,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 268,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 269,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 270,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 271,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 272,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 273,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 274,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 275,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 276,
+    "is": "wrong",
+    "why": "dotted spinner ring, not remove"
+  },
+  {
+    "i": 277,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 278,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 279,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 280,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 281,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 282,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 283,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 284,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 285,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 286,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 287,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 288,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 289,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 290,
+    "is": "wrong",
+    "why": "two separated squares, not a grid"
+  },
+  {
+    "i": 291,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 292,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 293,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 294,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 295,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 296,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 297,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 298,
+    "is": "right",
+    "why": ""
+  },
+  {
+    "i": 299,
+    "is": "right",
+    "why": ""
+  }
+]

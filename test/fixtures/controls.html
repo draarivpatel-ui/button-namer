@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>fixture</title>
+<style>
+button,a{display:inline-block;margin:6px;padding:8px;color:#222;background:#eee;border:0;font-size:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.burger{width:24px;height:3px;background:#333;position:relative;display:block;margin:10px 0}.burger:before,.burger:after{content:"";position:absolute;left:0;width:24px;height:3px;background:#333}.burger:before{top:-8px}.burger:after{top:8px}
+.bars span{display:block;width:22px;height:3px;background:#fff;margin:4px 0}.bars{background:#036}
+.cx{position:relative;width:40px;height:40px}.cx:before,.cx:after{content:"";position:absolute;left:19px;top:8px;width:2px;height:24px;background:#000;transform:rotate(45deg)}.cx:after{transform:rotate(-45deg)}
+.bg{width:40px;height:40px;background:#0a5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E") center/24px no-repeat}
+.mask i{display:block;width:24px;height:24px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E") center/contain no-repeat}
+.st{fill:none;stroke:#c00;stroke-width:2}.caret{border:8px solid transparent;border-top-color:#000;display:block;width:0;height:0}
+</style>
+<svg style="display:none"><symbol id="s-search" viewBox="0 0 24 24"><circle class="st" cx="11" cy="11" r="8"/><path class="st" d="m21 21-4.3-4.3"/></symbol><symbol id="s-cur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol></svg>
+<!-- data-want: what paint should resemble; data-name: expected name ("" = none) -->
+<button data-want="search" data-name=""><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+<button data-want="search" data-name="Find" aria-label="Find"><svg width="16" height="16" viewBox="0 0 24 24" class="st"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+<button data-want="search" data-name=""><svg width="20" height="20"><use href="#s-search"></use></svg></button>
+<button data-want="search" data-name="" style="color:#fff;background:#000"><svg width="20" height="20"><use xlink:href="#s-cur"></use></svg></button>
+<button data-want="search" data-name="" class="bg"></button>
+<button data-want="search" data-name="" class="mask"><i></i></button>
+<a href="#" data-want="search" data-name=""><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#06c"/><g transform="translate(8 8)" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></g></svg></a>
+<a href="#" data-want="search" data-name="magnifier"><img width="24" height="24" alt="magnifier" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E"></a>
+<button data-want="menu" data-name=""><span class="burger"></span></button>
+<button data-want="menu" data-name="" class="bars"><span></span><span></span><span></span></button>
+<button data-want="close" data-name="" class="cx"></button>
+<button data-want="close" data-name="" style="font:20px Arial"><span aria-hidden="true">&times;</span></button>
+<button data-want="" data-name="Buy now">Buy now</button>
+<button data-want="menu" data-name="Open menu" class="bars"><span></span><span></span><span></span><b class="sr">Open menu</b></button>
+<button data-want="menu" data-name="Titled" title="Titled" class="bars"><span></span><span></span><span></span></button>
+<button data-want="search" data-name="svgname"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" role="img"><title>svgname</title><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+<span id="lab" hidden>From elsewhere</span><button data-want="menu" data-name="From elsewhere" aria-labelledby="lab" class="bars"><span></span><span></span><span></span></button>
+<button data-want="menu" data-name="" aria-labelledby="nothere" aria-label=" " class="bars"><span></span><span></span><span></span></button>
+<button id="loop1" aria-labelledby="loop2" data-want="menu" data-name="" class="bars"><span></span><span></span><span></span></button><button id="loop2" aria-labelledby="loop1" data-want="menu" data-name="" class="bars"><span></span><span></span><span></span></button>
+<button id="self" aria-labelledby="self extra" aria-label="Delete" data-want="menu" data-name="Delete report" class="bars"><span></span><span></span><span></span></button><span id="extra">report</span>
+<style>.gen::before{content:attr(data-t)}</style><button class="gen bars" data-t="Made by style" data-want="" data-name="Made by style"><span></span><span></span><span></span></button>
+<button data-want="" data-name=""></button>
+<a href="#" data-want="" data-name=""><span aria-hidden="true">Decor words</span></a>
+<label>Lab <input type="button" data-want="" data-name="Lab" value="Go"></label>
+<button data-want="search" data-name="" style="opacity:.6"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="transform:scale(.8)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+<shadow-btn></shadow-btn><closed-btn></closed-btn>
+<script>
+customElements.define('shadow-btn',class extends HTMLElement{connectedCallback(){this.attachShadow({mode:'open'}).innerHTML='<style>svg{fill:none;stroke:navy;stroke-width:2}</style><button data-want="search" data-name=""><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>'}});
+customElements.define('closed-btn',class extends HTMLElement{connectedCallback(){this.style.cssText='display:inline-block;width:30px;height:30px';this.attachShadow({mode:'closed'}).innerHTML='<button>x</button>'}});
+</script></html>

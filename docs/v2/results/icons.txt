@@ -1,0 +1,10 @@
+sealed families: ant-design, clarity, eva, gg, glyphs, griddy-icons, mingcute, qingicon, qlementine-icons, stash
+GATE near duplicates removed: 82.2% right (1715 of 2087), 95% range 80.5 to 83.8. Goal 85% = 1774 icons: MISSED
+counting a same-job answer as right: 83.3%
+near duplicates kept: 86.5% (3551)
+per family: ant-design 81.6% (141), clarity 91.3% (127), eva 94.2% (104), gg 79.5% (78), glyphs 76.9% (568), griddy-icons 98.0% (151), mingcute 80.0% (360), qingicon 76.1% (268), qlementine-icons 91.4% (140), stash 79.3% (150)
+average of families: 84.8%
+icons that are none of our actions and still got an action as best answer: 8.9% (451 of 5061)
+weakest actions: history 3/13, undo 5/13, time 6/14, remove 4/9, link 13/23, fullscreen 8/14, add 4/7, rss 6/10, document 26/43, copy 23/38, close 13/21, next 15/24, settings 26/41, language 39/59
+best answer among the 98 actions only: 86.5% (1806 of 2087)
+only when sure (line 0.977): right 75.0% (81 of 108 names given to all 7148 icons), speaks on 4.1% of the action icons

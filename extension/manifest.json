@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Button Namer",
+  "version": "0.1.0",
+  "description": "Gives a spoken name to buttons that are only a picture. Works on your device, without a server.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "background": { "service_worker": "worker.js" },
+  "action": { "default_title": "Button Namer", "default_popup": "popup.html" },
+  "commands": { "toggle": { "suggested_key": { "default": "Alt+Shift+N" }, "description": "Name the buttons on this page, or take the names back" } },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}

@@ -1,0 +1,9 @@
+data/
+runs/
+node_modules/
+.venv/
+.DS_Store
+__pycache__/
+*.log
+tmp/
+crawl/inpage.bundle.js

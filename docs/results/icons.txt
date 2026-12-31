@@ -1,0 +1,8 @@
+test families: andrsrxn, famicons, iconmind, ix, jam, keyline-icons, lets-icons, octicon, tdesign
+GATE near duplicates removed: 81.3% right (1952 of 2400), 95% range 79.7 to 82.8
+counting a same-job answer as right: 83.5%
+near duplicates kept: 87.9% (6170)
+per family: andrsrxn 89.9% (199), famicons 87.7% (203), iconmind 73.3% (374), ix 79.7% (118), jam 82.9% (152), keyline-icons 86.0% (701), lets-icons 70.8% (359), octicon 88.2% (119), tdesign 79.4% (175)
+average of families: 82.0%
+icons that are none of our actions and still got an action as best answer: 20.2% (1115 of 5526)
+weakest actions: map 7/22, menu 5/12, stop 3/6, settings 17/33, redo 8/14, repeat 12/21, next 19/33, people 22/38, language 28/48, add 3/5, exitfullscreen 9/15, fastforward 8/13, up 22/35, accessibility 12/19

@@ -1,0 +1,71 @@
+{
+ "seed": 20261230,
+ "same_drawing_threshold": 0.985,
+ "test_families": [
+  [
+   "jam"
+  ],
+  [
+   "tdesign"
+  ],
+  [
+   "keyline-icons"
+  ],
+  [
+   "andrsrxn"
+  ],
+  [
+   "octicon"
+  ],
+  [
+   "iconmind"
+  ],
+  [
+   "famicons",
+   "ion"
+  ],
+  [
+   "ix"
+  ],
+  [
+   "lets-icons"
+  ]
+ ],
+ "validation_families": [
+  [
+   "uil",
+   "uim",
+   "uis",
+   "uit"
+  ],
+  [
+   "vaadin"
+  ],
+  [
+   "heroicons",
+   "heroicons-outline",
+   "heroicons-solid",
+   "sidekickicons"
+  ],
+  [
+   "kubai-duotone",
+   "kubai-line"
+  ],
+  [
+   "ri"
+  ],
+  [
+   "uix",
+   "uix-sharp",
+   "uix-solid"
+  ]
+ ],
+ "always_training": [
+  "bi",
+  "fa6-solid",
+  "ic",
+  "lucide"
+ ],
+ "train_icons": 129347,
+ "test_icons_sha256": "853dd48d3cfaa9e628eda91fabb3c7cae2e9cd79e6d5773da03baa3083f0b461"
+}

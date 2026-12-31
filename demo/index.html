@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Button Namer demo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ff8a3c' d='M4 1h8a3.4 3.4 0 0 1 3 3.4v4.2A3.4 3.4 0 0 1 12 12H9l-5 3.6V12a3.4 3.4 0 0 1-3-3.4V4.4A3.4 3.4 0 0 1 4 1z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="shop-icon--social-x" viewBox="0 0 24 24"><path d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></symbol></svg>
+<div class="page">
+<div class="shop" id="shop">
+  <div class="b1"><span>Free postage on two records or more</span><button class="q1" aria-label="Close the notice"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <header>
+    <button class="site-header__button site-header__button--menu"><span class="site-header__button-text site-header__button-text--menu"><svg id="Layer_1" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></span></button>
+    <strong>Night Bus Records</strong>
+    <nav>
+      <button data-target="AskShop"><svg class="icn-search sprite" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+      <a href="#a" class="q2" aria-label="Your account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a>
+      <a href="#b" class="q2" aria-label="Your crate"><svg class="icon icon-cart" viewBox="0 0 24 24"><path d="M2 3h3l2.6 12.5h11L21 7H6"/><circle cx="9" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <div class="sleeve">
+      <svg class="art" viewBox="0 0 400 400" aria-hidden="true"><rect width="400" height="400" fill="#2b1140"/><circle cx="286" cy="118" r="62" fill="#ff8a3c"/><path d="M0 262h400v138H0z" fill="#160722"/><path d="M34 176h250a34 34 0 0 1 34 34v96H34z" fill="#e8415d"/><path d="M52 196h52v40H52zm66 0h52v40h-52zm66 0h52v40h-52z" fill="#ffd9a0"/><path d="M252 196h30a18 18 0 0 1 18 18v22h-48z" fill="#ffd9a0"/><path d="M34 262h284v10H34z" fill="#2b1140"/><circle cx="94" cy="308" r="24" fill="#0c0413"/><circle cx="94" cy="308" r="10" fill="#ff8a3c"/><circle cx="256" cy="308" r="24" fill="#0c0413"/><circle cx="256" cy="308" r="10" fill="#ff8a3c"/><path d="M0 352h60v6H0zm100 0h60v6h-60zm100 0h60v6h-60zm100 0h60v6h-60z" fill="#ffd9a0"/></svg>
+      <button class="ctrl-btn disabled prev-btn" data-target="#cardSlider"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+      <a class="carouselArrowCircleNext" href="#"><img src="img/arrow-right-solid-blue.svg" width="24" height="24"></a>
+      <button class="q3 h" aria-label="Save this record"><svg viewBox="0 0 24 24"><path d="M12 20.5S3 15 3 8.7A4.7 4.7 0 0 1 12 7a4.7 4.7 0 0 1 9 1.7C21 15 12 20.5 12 20.5z"/></svg></button>
+    </div>
+    <div class="info">
+      <h1>Last Stop, Upper Deck</h1>
+      <p>The Lamplighters, 1981. Twelve inch, orange vinyl.</p>
+      <div class="player">
+        <button class="q4" aria-label="Shuffle"><svg viewBox="0 0 24 24"><path d="M3 7h3.5c5 0 5.5 10 10.5 10H21M3 17h3.5c1.8 0 3-1.3 4-3M14 9c.8-1.2 1.8-2 3-2h4M18 4l3 3-3 3M18 14l3 3-3 3"/></svg></button>
+        <button class="q4 f" aria-label="Previous track"><svg class="icon icon-skip-back" viewBox="0 0 24 24"><path d="M19 5v14L8 12zM5 5h2.2v14H5z"/></svg></button>
+        <button class="q4 f big" id="pp" aria-label="Play"><svg class="icon icon-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button>
+        <button class="q4 f" aria-label="Next track"><svg class="icon icon-skip-forward" viewBox="0 0 24 24"><path d="M5 5v14l11-7zM16.8 5H19v14h-2.2z"/></svg></button>
+        <button class="q4" aria-label="Volume"><svg class="icon icon-volume" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg></button>
+      </div>
+      <div class="track" aria-hidden="true"><i id="bar"></i></div>
+      <div class="buy">
+        <b>£18</b>
+        <span class="qty"><button class="q5" aria-label="One less"><svg class="icon icon-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><output id="n">1</output><button class="q5" aria-label="One more"><svg class="icon icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button></span>
+        <button class="add">Put it in the crate</button>
+      </div>
+      <div class="more">
+        <button><i class="fas fa-link"><svg viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.400l-1.2 1.200M14 10a4.5 4.5 0 0 0-6.4 0l-3 3A4.5 4.5 0 0 0 11 19.400l1.2-1.2"/></svg></i></button>
+        <span>The Lamplighters</span>
+        <a href="https://twitter.com/your-shop"><i class="fa fa-twitter"><svg class="full" viewBox="0 0 24 24"><path d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg></i></a>
+        <a href="https://youtube.com/your-shop"><svg class="full" viewBox="0 0 24 24"><path d="M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z"/></svg></a>
+        <a href="https://www.facebook.com/your-shop" class="d-block text-light px-2"><i class="bi bi-facebook"><svg class="full" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978c.401 0 .955.042 1.468.103a9 9 0 0 1 1.141.195v3.325a9 9 0 0 0-.653-.036a27 27 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.7 1.7 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103l-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647"/></svg></i></a>
+      </div>
+    </div>
+  </main>
+  <section class="crate">
+    <h2>More from the crate</h2>
+    <div class="row">
+      <a class="sc-pcwJP hlRElQ" href="#c"><img class="sc-pQfSI cYMvDZ" src="img/7f31c0a94e5d2b8860f1_full.svg"></a>
+      <a href="#d"><img src="img/my-records-new.svg"></a>
+      <a href="#e"><img src="img/CqeALrtkpE.svg"></a>
+      <div class="card c1"><a class="entry-link" href="#f"></a></div>
+      <div class="card c2"><a class="white smaller nospace padvertless wrap" href="#g"></a></div>
+      <button class="search-icon"><svg class="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.500L21 21"/></svg></button>
+    </div>
+  </section>
+  <footer>
+    <form class="mail"><input type="email" aria-label="Your email" placeholder="Email"><button type="button" class="intro-send-btn"><svg viewBox="0 0 24 24"><path d="M12 20V5M5.5 11.500L12 5l6.5 6.5"/></svg></button></form>
+    <div class="links"><a href="https://www.youtube.com/your-shop" class="social-links__link"><svg class="full" viewBox="0 0 24 24"><path d="M23.498 6.186a3.02 3.02 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.02 3.02 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.02 3.02 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.02 3.02 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814M9.545 15.568V8.432L15.818 12z"/></svg></a><a href="https://twitter.com/your-shop" class="social-links__link"><svg class="full" viewBox="0 0 24 24"><path d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg></a><a href="https://www.facebook.com/your-shop"><img src="img/fb.svg" width="24" height="24"></a></div>
+    <div class="by"><span>Sleeve by Paper Tram</span><a href="https://x.com/your-shop" class="inline-flex items-center justify-center p-10 text-xl transition-colors hocus:text-denim"><svg class="icon select-none full" viewBox="0 0 24 24"><use href="#shop-icon--social-x"/></svg></a><span>Pressed by Tramline</span><a href="https://twitter.com/your-shop" class="skey"><svg class="full" viewBox="0 0 24 24"><path d="M14.234 10.162L22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299l-.929-1.329L3.076 1.56h3.182l5.965 8.532l.929 1.329l7.754 11.09h-3.182z"/></svg></a></div>
+  </footer>
+</div>
+<section class="voice" aria-labelledby="vh">
+  <div class="head"><h2 id="vh">Screen reader says</h2><output id="tally"></output></div>
+  <div class="now"><p id="now" aria-hidden="true"></p>
+    <div class="set"><label class="sw"><input type="checkbox" role="switch" id="on"><span></span>Name the buttons</label><label class="sw sm"><input type="checkbox" role="switch" id="aloud"><span></span>Out loud</label></div></div>
+  <ol id="list"></ol>
+</section>
+<div id="tip" aria-hidden="true"></div>
+</div>
+<section class="facts">
+  <div class="wrap">
+    <h2>One goal missed, one goal reached</h2>
+    <dl class="nums">
+      <div class="miss"><dt>82.2%</dt><dd>of icons right on icon sets it never saw, when it must always answer. The goal was 85%. Missed.</dd></div>
+      <div><dt>97.6%</dt><dd>of its names right on English websites it never saw. The goal was 95%. It spoke on 57.6% of the buttons and kept silent on the rest.</dd></div>
+      <div><dt>100 of 103</dt><dd>names right on buttons that had no name at all. It kept silent on 107 others. The AI wrote the answers, not a person.</dd></div>
+    </dl>
+    <div class="cols">
+      <div><h3>A helper until the real name comes</h3><p>Button Namer fills the gap until the owner of a site names the button. It does not replace a proper name. A button that has one is left alone.</p></div>
+      <div><h3>This shop is made up</h3><p>Its 20 buttons and links without a name got code from real ones of the same kinds, drawn at random among those that fit a shop. It names 13 of them (12 when this page is opened from the disk), which is kinder than the real web. On 210 real ones it spoke for 103. When it is not sure it says nothing, because a wrong name can be worse than none.</p></div>
+      <div><h3>178 KB, and why</h3><p>The plan was 100 KB. Three sizes were trained the same way. The middle one read more icons right than the small one, and the largest did not get further ahead.</p></div>
+      <div><h3>Do you use a screen reader?</h3><p>It was tested by the AI that built it, not yet by a blind person. Please say which names helped, which were wrong, and whether you would rather have silence. Open an issue in the project's repository.</p></div>
+    </div>
+  </div>
+</section>
+<script src="button-namer.js" data-wait></script>
+<script src="demo.js"></script>
+</body>
+</html>

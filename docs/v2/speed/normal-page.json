@@ -1,0 +1,41 @@
+{
+ "machine": "Apple M1",
+ "date": "2026-12-31",
+ "browser": "Chrome headless 161.0.8219.4",
+ "rounds": 20,
+ "loadBefore": 2.7,
+ "loadAfter": 2.4,
+ "opened": 1758,
+ "nets": {
+  "big2": {
+   "median, as a script": {
+    "buttons": 6,
+    "work": 38.4,
+    "workSlowestTenth": 40.8,
+    "reading": 9.3,
+    "longest": 9.6
+   },
+   "median, pasted": {
+    "buttons": 6,
+    "work": 95.2,
+    "workSlowestTenth": 106.1,
+    "reading": 11.5,
+    "longest": 23.5
+   },
+   "p95, as a script": {
+    "buttons": 41,
+    "work": 111.1,
+    "workSlowestTenth": 112.4,
+    "reading": 9.5,
+    "longest": 7.7
+   },
+   "p95, pasted": {
+    "buttons": 41,
+    "work": 387.4,
+    "workSlowestTenth": 389.5,
+    "reading": 11.6,
+    "longest": 23.9
+   }
+  }
+ }
+}

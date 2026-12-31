@@ -1,0 +1,45 @@
+name: A button got a wrong name, or none
+description: For people who use a screen reader. Tell us what it said and what it should say.
+title: "Button: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: The web address, or the name of the site. Please leave out pages that only you can open.
+    validations:
+      required: true
+  - type: input
+    id: button
+    attributes:
+      label: Which button or link?
+      description: Where it is or what it does. For example, the second button after the search field.
+    validations:
+      required: true
+  - type: input
+    id: said
+    attributes:
+      label: What did your screen reader say?
+      description: If it only said button or link, write that.
+    validations:
+      required: true
+  - type: input
+    id: should
+    attributes:
+      label: What should it say?
+    validations:
+      required: false
+  - type: input
+    id: setup
+    attributes:
+      label: Which screen reader and browser do you use?
+      description: For example, NVDA with Chrome.
+    validations:
+      required: false
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: For example, whether silence would have been better than this name.
+    validations:
+      required: false

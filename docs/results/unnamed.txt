@@ -1,0 +1,5 @@
+210 unnamed controls on 124 sites read by hand; 150 have a name we could give, the others are logos, photos or unclear and should stay silent
+words alone: spoke 82, right 81 (98.8%, range 93.4 to 99.8), found 54.0% of the ones with an answer; without social links 13 of 14
+drawing alone: spoke 11, right 11 (100.0%, range 74.1 to 100.0), found 7.3% of the ones with an answer; without social links 11 of 11
+both together: spoke 113, right 109 (96.5%, range 91.3 to 98.6), found 72.7% of the ones with an answer; without social links 41 of 45
+  wrong: Send (read as Telegram); Shopping cart (read as nothing); Shopping cart (read as nothing); Home (read as confirm)

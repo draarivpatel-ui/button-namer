@@ -1,0 +1,209 @@
+{
+ "best": "big3",
+ "chosen": "big2",
+ "out": [],
+ "speed": {
+  "machine": "Apple M1",
+  "date": "2026-12-31",
+  "browser": "Chrome headless 161.0.8219.4",
+  "rounds": 20,
+  "loadBefore": 1.2,
+  "loadAfter": 1.6,
+  "opened": 1758,
+  "nets": {
+   "big2": {
+    "median, as a script": {
+     "buttons": 6,
+     "work": 38.9,
+     "workSlowestTenth": 40,
+     "reading": 9.2,
+     "longest": 9.4
+    }
+   },
+   "big3": {
+    "median, as a script": {
+     "buttons": 6,
+     "work": 42.8,
+     "workSlowestTenth": 43.1,
+     "reading": 10,
+     "longest": 7.7
+    }
+   },
+   "cloud1": {
+    "median, as a script": {
+     "buttons": 6,
+     "work": 35.8,
+     "workSlowestTenth": 36.8,
+     "reading": 8.5,
+     "longest": 8.9
+    }
+   },
+   "cloud2act": {
+    "median, as a script": {
+     "buttons": 6,
+     "work": 36,
+     "workSlowestTenth": 36.8,
+     "reading": 8.5,
+     "longest": 9.1
+    }
+   },
+   "mac1": {
+    "median, as a script": {
+     "buttons": 6,
+     "work": 32.9,
+     "workSlowestTenth": 33.7,
+     "reading": 8.5,
+     "longest": 8.2
+    }
+   },
+   "tiny2": {
+    "median, as a script": {
+     "buttons": 6,
+     "work": 35.7,
+     "workSlowestTenth": 36.7,
+     "reading": 8.5,
+     "longest": 8.9
+    }
+   }
+  }
+ },
+ "networks": [
+  {
+   "name": "mac1",
+   "bytes": 97680,
+   "offset": 1,
+   "right": 1535,
+   "of": 1740,
+   "forced": 1587,
+   "ms": 32.9,
+   "made": {
+    "at": 26000,
+    "name": "mac1",
+    "w": "20,44,92,176",
+    "deep": "1,3,2",
+    "bits": 4,
+    "teacher": false,
+    "seed": 1,
+    "steps": 26000,
+    "bs": 640,
+    "lr": 0.006,
+    "weights": 157667
+   }
+  },
+  {
+   "name": "cloud1",
+   "bytes": 98000,
+   "offset": 1.75,
+   "right": 1532,
+   "of": 1740,
+   "forced": 1586,
+   "ms": 35.8,
+   "made": {
+    "at": 120000,
+    "side": 64,
+    "name": "cloud1",
+    "w": "20,44,92,176",
+    "deep": "1,3,2",
+    "bits": 4,
+    "teacher": false,
+    "seed": 1,
+    "steps": 120000,
+    "bs": 1024,
+    "lr": 0.006,
+    "weights": 157987
+   }
+  },
+  {
+   "name": "cloud2act",
+   "bytes": 98000,
+   "offset": 2,
+   "right": 1525,
+   "of": 1740,
+   "forced": 1583,
+   "ms": 36,
+   "made": {
+    "at": 120000,
+    "side": 64,
+    "name": "cloud2act",
+    "w": "20,44,92,176",
+    "deep": "1,3,2",
+    "bits": 4,
+    "teacher": false,
+    "seed": 1,
+    "steps": 120000,
+    "bs": 1024,
+    "lr": 0.006,
+    "weights": 157987
+   }
+  },
+  {
+   "name": "tiny2",
+   "bytes": 98000,
+   "offset": 2,
+   "right": 1556,
+   "of": 1740,
+   "forced": 1603,
+   "ms": 35.7,
+   "made": {
+    "at": 100000,
+    "side": 64,
+    "name": "tiny2",
+    "w": "20,44,92,176",
+    "deep": "1,3,2",
+    "bits": 4,
+    "teacher": false,
+    "seed": 7,
+    "steps": 100000,
+    "bs": 1024,
+    "lr": 0.006,
+    "weights": 157987
+   }
+  },
+  {
+   "name": "big2",
+   "bytes": 178488,
+   "offset": 2,
+   "right": 1564,
+   "of": 1740,
+   "forced": 1605,
+   "ms": 38.9,
+   "made": {
+    "at": 100000,
+    "side": 64,
+    "name": "big2",
+    "w": "32,64,128,256",
+    "deep": "2,3,2",
+    "bits": 4,
+    "teacher": false,
+    "seed": 7,
+    "steps": 100000,
+    "bs": 1024,
+    "lr": 0.006,
+    "weights": 301283
+   }
+  },
+  {
+   "name": "big3",
+   "bytes": 296424,
+   "offset": 2,
+   "right": 1565,
+   "of": 1740,
+   "forced": 1613,
+   "ms": 42.8,
+   "made": {
+    "at": 100000,
+    "side": 64,
+    "name": "big3",
+    "w": "40,88,176,344",
+    "deep": "2,3,2",
+    "bits": 4,
+    "teacher": false,
+    "seed": 7,
+    "steps": 100000,
+    "bs": 1024,
+    "lr": 0.006,
+    "weights": 518635
+   }
+  }
+ ]
+}

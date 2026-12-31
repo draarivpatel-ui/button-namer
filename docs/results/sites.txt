@@ -1,0 +1,39 @@
+test sites: 1896 tried, 1070 opened, 826 skipped (refused, no address, filtered or too slow)
+our name reader and Chrome disagree: 498 times we saw a name that Chrome did not (left alone), 12 times we missed a name
+left out because they could be neither drawn nor read: 994 of 7912
+
+English pages: 4496 controls on 548 sites, 227 could not be drawn
+  words, always guessing             right  85.5% (2747 of 3214, range 84.2 to 86.6), speaks 71.5%
+  words alone                        right  94.5% (1716 of 1815, range 93.4 to 95.5), speaks 40.4%
+  drawing alone                      right  96.2% (251 of 261, range 93.1 to 97.9), speaks 5.8%
+  both together                      right  94.0% (2696 of 2868, range 93.1 to 94.8), speaks 63.8%
+
+English pages, no social links: 3063 controls on 517 sites, 140 could not be drawn
+  words, always guessing             right  78.1% (1391 of 1781, range 76.1 to 80.0), speaks 58.1%
+  words alone                        right  94.2% (360 of 382, range 91.4 to 96.2), speaks 12.5%
+  drawing alone                      right  96.2% (251 of 261, range 93.1 to 97.9), speaks 8.5%
+  both together                      right  93.4% (1340 of 1435, range 92.0 to 94.6), speaks 46.8%
+
+English pages, code gives no words: 1282 controls on 281 sites, 0 could not be drawn
+  words, always guessing             right      - (0 of 0, range 0.0 to 100.0), speaks 0.0%
+  words alone                        right      - (0 of 0, range 0.0 to 100.0), speaks 0.0%
+  drawing alone                      right 100.0% (33 of 33, range 89.6 to 100.0), speaks 2.6%
+  both together                      right  91.1% (154 of 169, range 85.9 to 94.5), speaks 13.2%
+
+phone size, English: 1664 controls on 183 sites, 52 could not be drawn
+  words, always guessing             right  82.2% (967 of 1177, range 79.9 to 84.2), speaks 70.7%
+  words alone                        right  87.6% (509 of 581, range 84.7 to 90.0), speaks 34.9%
+  drawing alone                      right  96.4% (81 of 84, range 90.0 to 98.8), speaks 5.0%
+  both together                      right  90.5% (940 of 1039, range 88.5 to 92.1), speaks 62.4%
+
+other languages: 2422 controls on 262 sites, 167 could not be drawn
+  words, always guessing             right  47.4% (706 of 1491, range 44.8 to 49.9), speaks 61.6%
+  words alone                        right  81.8% (526 of 643, range 78.6 to 84.6), speaks 26.5%
+  drawing alone                      right  22.1% (27 of 122, range 15.7 to 30.3), speaks 5.0%
+  both together                      right  58.6% (670 of 1143, range 55.7 to 61.4), speaks 47.2%
+
+average of the sites where it spoke: 94.8% right (510 sites)
+names given: X (Twitter) 254/298, Facebook 255/258, Instagram 229/231, YouTube 206/212, LinkedIn 183/188, Search 165/179, Previous 161/167, Home 159/166, Close 147/152, Next 138/146, Menu 120/124, Favorite 101/102, TikTok 66/67, Play 56/57, Expand 25/37, Account 32/34, Pause 29/32, Pinterest 27/27, Shopping cart 24/25, GitHub 14/24, Link 22/23, Bluesky 21/21, Information 19/20, Email 12/16, Video 7/13, Share on ... 13/13, Accessibility 12/12, App Store 11/11, Dark mode 11/11, Telegram 11/11, Google Play 8/10, RSS feed 10/10, Discord 10/10, Notifications 7/9, Threads 9/9, WhatsApp 9/9, Up 8/8, Chat 7/8, Reddit 6/6, Spotify 6/6
+
+controls with no name on these pages, counted by our own name reader: 3813 of 123398 visible buttons and links, on 440 of 1070 pages
+unnamed small pictures in English pages: 909, now named: 453 (49.8%)

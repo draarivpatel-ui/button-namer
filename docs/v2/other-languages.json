@@ -1,0 +1,303 @@
+{
+ "what": "Names on pages in other languages that the English answer key counted as wrong, read again after the sealed run by the AI tool that built this. Doubtful ones count as wrong. No score is changed.",
+ "random": [
+  {
+   "said": "X (Twitter)",
+   "from": "words",
+   "site": "تابِعنا عبر تويتر",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "بعدی",
+   "is": "wrong",
+   "why": "the arrow means next, the page reads from right to left"
+  },
+  {
+   "said": "Close",
+   "from": "words",
+   "site": "Погоджуюсь",
+   "is": "wrong",
+   "why": "the site says I agree"
+  },
+  {
+   "said": "Close",
+   "from": "words",
+   "site": "닫기",
+   "is": "right"
+  },
+  {
+   "said": "Next",
+   "from": "words",
+   "site": "Previous",
+   "is": "wrong",
+   "why": "the class says next, the site says Previous"
+  },
+  {
+   "said": "Search",
+   "from": "words",
+   "site": "Abrir pesquisa",
+   "is": "right"
+  },
+  {
+   "said": "Play",
+   "from": "words",
+   "site": "Wiedergabe Leertaste",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "words",
+   "site": "Bottone cerca",
+   "is": "right"
+  },
+  {
+   "said": "Play",
+   "from": "words",
+   "site": "Wiedergabe [Leertaste]",
+   "is": "right"
+  },
+  {
+   "said": "Next",
+   "from": "words",
+   "site": "次へ",
+   "is": "right"
+  },
+  {
+   "said": "Next",
+   "from": "words",
+   "site": "Zur nächsten Seite springen",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "words",
+   "site": "Zoeken",
+   "is": "right"
+  },
+  {
+   "said": "Instagram",
+   "from": "words",
+   "site": "تابِعنا عبر إنستغرام",
+   "is": "right"
+  },
+  {
+   "said": "Call",
+   "from": "words",
+   "site": "Звоните (phone number)",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "words",
+   "site": "Открыть поиск",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "words",
+   "site": "Ara",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "words",
+   "site": "이전 슬라이드",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "words",
+   "site": "Поиск",
+   "is": "right"
+  },
+  {
+   "said": "Menu",
+   "from": "words",
+   "site": "Άνοιγμα μενού",
+   "is": "right"
+  },
+  {
+   "said": "Next",
+   "from": "words",
+   "site": "Mover a la derecha",
+   "is": "right"
+  },
+  {
+   "said": "Home",
+   "from": "words",
+   "site": "на главную",
+   "is": "right"
+  },
+  {
+   "said": "Shopping cart",
+   "from": "words",
+   "site": "Agregar al carrito",
+   "is": "wrong",
+   "why": "the site says add to cart"
+  },
+  {
+   "said": "Next",
+   "from": "words",
+   "site": "अगला",
+   "is": "right"
+  },
+  {
+   "said": "LinkedIn",
+   "from": "words",
+   "site": "میدانه در لینکدین",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Vorherige Folie",
+   "is": "right"
+  },
+  {
+   "said": "YouTube",
+   "from": "words",
+   "site": "유튜브",
+   "is": "right"
+  },
+  {
+   "said": "Next",
+   "from": "words",
+   "site": "अगली खबर",
+   "is": "right"
+  },
+  {
+   "said": "X (Twitter)",
+   "from": "words",
+   "site": "link description",
+   "is": "right",
+   "why": "the control links to X; the site itself only wrote a placeholder"
+  },
+  {
+   "said": "Settings",
+   "from": "words",
+   "site": "مستويات الجودة",
+   "is": "wrong",
+   "why": "the site says quality levels"
+  },
+  {
+   "said": "Previous",
+   "from": "words",
+   "site": "Articles précédents",
+   "is": "right"
+  }
+ ],
+ "drawing": [
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "بعدی",
+   "is": "wrong",
+   "why": "the arrow means next, the page reads from right to left"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Vorherige Folie",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Recurso anterior",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Předchozí",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Banner trước",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "drawing",
+   "site": "Άνοιγμα αναζήτησης",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "drawing",
+   "site": "Buscar conteúdos",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Önceki",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Ir para o anterior",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Publications Instagram précédentes",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "drawing",
+   "site": "Zoek",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Mise en avant précédente 1 sur 4",
+   "is": "right"
+  },
+  {
+   "said": "Search",
+   "from": "drawing",
+   "site": "Buscar",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "بعدی",
+   "is": "wrong",
+   "why": "the arrow means next, the page reads from right to left"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Slide anterior",
+   "is": "right"
+  },
+  {
+   "said": "Shopping cart",
+   "from": "drawing",
+   "site": "Carrinho de compras",
+   "is": "right"
+  },
+  {
+   "said": "Previous",
+   "from": "drawing",
+   "site": "Ir para o item anterior",
+   "is": "right"
+  },
+  {
+   "said": "Settings",
+   "from": "drawing",
+   "site": "Настройки",
+   "is": "right"
+  }
+ ]
+}

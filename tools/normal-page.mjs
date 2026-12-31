@@ -1,0 +1,27 @@
+// How long does naming all buttons of a normal page take? (rule in docs/v2/RULES.md)
+// make: node tools/normal-page.mjs make folder a.bin b.bin ...   counts small picture buttons on every opened page (named or not), puts that many icons without a name on a page, builds the script once for each network
+// run:  node normal-page.mjs run folder [rounds] [short]  (short: only the case the size rule looks at)                 (on the machine that is measured, folder made before) fresh page every time, networks take turns. As a script: the way the extension and the demo run it, with the WebAssembly core. Pasted: without it
+import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import zlib from 'node:zlib';
+const [, , what, dir, ...rest] = process.argv, q = (v, p) => { v = [...v].sort((a, b) => a - b); return v[Math.min(v.length - 1, Math.floor(p * v.length))]; };
+if (what === 'make') {
+  const { build } = await import('esbuild'); fs.mkdirSync(dir, { recursive: true }); const n = [];
+  for (const s of JSON.parse(fs.readFileSync('data/crawl/sites.json'))) { if (s.part !== 'val' && s.part !== 'test') continue; let r; try { r = JSON.parse(zlib.gunzipSync(fs.readFileSync(`data/out/${s.site}.json.gz`))); } catch { continue; } if (r.out) n.push(r.out.filter(c => c.ok ? c.size <= 100 : c.why === 'unreadable' && Math.max(c.rect[2], c.rect[3]) <= 100 /* the browser did not let the crawler read that picture */).length); }
+  const src = {}, I = JSON.parse(fs.readFileSync('data/v2/heldout-val.json')).filter(x => x[2] < 98 && x[3] === 1 && !x[4]), step = 137, count = { median: q(n, .5), p95: q(n, .95) }, seen = new Set(), icons = [];
+  for (let i = 0; icons.length < count.p95; i = (i + step) % I.length) { const [set, name] = I[i]; if (seen.has(i)) throw new Error('too few icons'); seen.add(i); const d = src[set] ||= JSON.parse(fs.readFileSync(`data/iconify/json/${set}.json`)), c = d.icons[name], g = k => c[k] ?? d[k]; icons.push(`<button type="button"><svg viewBox="${g('left') ?? 0} ${g('top') ?? 0} ${g('width') ?? 16} ${g('height') ?? 16}" width="24" height="24">${c.body}</svg></button>`); }
+  const pages = Object.fromEntries(Object.entries(count).map(([k, v]) => [k, { buttons: v, html: `<!doctype html><html lang="en"><title>Test</title><body>${icons.slice(0, v).join('\n')}</body></html>` }]));
+  fs.writeFileSync(path.join(dir, 'pages.json'), JSON.stringify({ opened: n.length, pages }));
+  for (const f of rest) await build({ bundle: true, format: 'iife', minify: true, charset: 'ascii', loader: { '.bin': 'binary' }, logLevel: 'error', target: 'chrome120', legalComments: 'none', entryPoints: ['src/entry/paste.js'], outfile: path.join(dir, path.basename(f, '.bin') + '.js'), plugins: [{ name: 'net', setup: b => b.onResolve({ filter: /model\.bin$/ }, () => ({ path: path.resolve(f) })) }] });
+  console.log(`${n.length} opened pages, small picture buttons: median ${count.median}, 95th percentile ${count.p95}`);
+} else {
+  const { chromium } = await import('playwright'), { opened, pages } = JSON.parse(fs.readFileSync(path.join(dir, 'pages.json'))), nets = fs.readdirSync(dir).filter(f => f.endsWith('.js')).map(f => [f.slice(0, -3), fs.readFileSync(path.join(dir, f), 'utf8')]), T = {}, rounds = +(rest[0] || 20), load = os.loadavg()[0];
+  const b = await chromium.launch({ headless: true, args: ['--mute-audio'] });
+  for (let k = 0; k < rounds; k++) for (const [pg, { buttons, html }] of Object.entries(pages)) for (const [name, code] of nets) for (const how of ['as a script', 'pasted']) {
+    if (rest[1] === 'short' && (pg !== 'median' || how === 'pasted')) continue;
+    const p = await b.newPage(); await p.setContent(html); await p.waitForTimeout(50);
+    const r = await p.evaluate(async ([code, how]) => { const a = performance.now(); if (how === 'pasted') (0, eval)(code); else { const s = document.createElement('script'); s.textContent = code; document.head.append(s); } const read = performance.now() - a; let still = 0; while (still < 5) { still = buttonNamer.idle() ? still + 1 : 0; await new Promise(r => setTimeout(r, 20)); if (performance.now() - a > 20000) throw new Error('not done'); } const s = buttonNamer.stats; return { read, work: read + s.busyMs, longest: s.longestMs, looked: s.named + s.notSure, missed: s.notSeen }; }, [code, how]);
+    if (r.looked !== buttons || r.missed) throw new Error(`${name} looked at ${r.looked} of ${buttons}`); ((T[name] ||= {})[`${pg}, ${how}`] ||= []).push(r); await p.close();
+  }
+  const v = b.version(); await b.close(); const out = { machine: os.cpus()[0].model, date: new Date().toISOString().slice(0, 10), browser: 'Chrome headless ' + v, rounds, loadBefore: +load.toFixed(1), loadAfter: +os.loadavg()[0].toFixed(1), opened, nets: {} };
+  for (const [name, P] of Object.entries(T)) for (const [pg, R] of Object.entries(P)) { const m = k => +q(R.map(r => r[k]), .5).toFixed(1); (out.nets[name] ||= {})[pg] = { buttons: pages[pg.split(',')[0]].buttons, work: m('work'), workSlowestTenth: +q(R.map(r => r.work), .9).toFixed(1), reading: m('read'), longest: m('longest') }; console.log(`${name}, ${pg}, ${pages[pg.split(',')[0]].buttons} buttons: ${m('work')} ms of work in all (median of ${R.length}; slowest tenth from ${q(R.map(r => r.work), .9).toFixed(1)}), of it reading the script ${m('read')}`); }
+  fs.writeFileSync(path.join(dir, 'speed.json'), JSON.stringify(out, null, 1)); console.log(out.machine, out.browser, 'load', out.loadBefore, out.loadAfter);
+}

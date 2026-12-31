@@ -1,0 +1,98 @@
+{
+ "seed": 20261231,
+ "families_to_draw_from": 44,
+ "sealed_families": [
+  [
+   "qlementine-icons"
+  ],
+  [
+   "mingcute"
+  ],
+  [
+   "qingicon"
+  ],
+  [
+   "eva"
+  ],
+  [
+   "clarity"
+  ],
+  [
+   "glyphs",
+   "glyphs-poly"
+  ],
+  [
+   "griddy-icons"
+  ],
+  [
+   "gg"
+  ],
+  [
+   "stash"
+  ],
+  [
+   "ant-design"
+  ]
+ ],
+ "sealed_action_icons": 2087,
+ "sealed_action_icons_with_near_copies": 3551,
+ "left_out_of_training_as_near_copies": 10781,
+ "opened_families": [
+  [
+   "uil",
+   "uim",
+   "uis",
+   "uit"
+  ],
+  [
+   "vaadin"
+  ],
+  [
+   "heroicons",
+   "heroicons-outline",
+   "heroicons-solid",
+   "sidekickicons"
+  ],
+  [
+   "kubai-duotone",
+   "kubai-line"
+  ],
+  [
+   "ri"
+  ],
+  [
+   "uix",
+   "uix-sharp",
+   "uix-solid"
+  ],
+  [
+   "jam"
+  ],
+  [
+   "tdesign"
+  ],
+  [
+   "keyline-icons"
+  ],
+  [
+   "andrsrxn"
+  ],
+  [
+   "octicon"
+  ],
+  [
+   "iconmind"
+  ],
+  [
+   "famicons",
+   "ion"
+  ],
+  [
+   "ix"
+  ],
+  [
+   "lets-icons"
+  ]
+ ],
+ "sealed_sha256": "9c67a62c8fc4c9807e0923a507cc615f32aebd89bf95714dd546a49803abe574"
+}

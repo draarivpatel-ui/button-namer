@@ -1,0 +1,581 @@
+{
+ "part": "sealed",
+ "tried": 1300,
+ "opened": 740,
+ "fails": {
+  "ERR_NAME_NOT_RESOLVED": 2,
+  "http-403": 185,
+  "ERR_CERT_COMMON_NAME_INVALID": 24,
+  "ERR_CONNECTION_RESET": 3,
+  "timeout": 48,
+  "no-address": 177,
+  "ERR_CONNECTION_REFUSED": 17,
+  "filtered": 50,
+  "http-500": 3,
+  "http-404": 13,
+  "http-447": 1,
+  "page.evaluate: TypeError: .for is not iterable": 1,
+  "ERR_SSL_PROTOCOL_ERROR": 4,
+  "ERR_CERT_AUTHORITY_INVALID": 5,
+  "http-503": 5,
+  "http-429": 2,
+  "ERR_SSL_UNRECOGNIZED_NAME_ALERT": 2,
+  "http-502": 1,
+  "http-402": 2,
+  "ERR_SSL_VERSION_OR_CIPHER_MISMATCH": 1,
+  "ERR_HTTP2_PROTOCOL_ERROR": 3,
+  "http-522": 2,
+  "http-468": 1,
+  "http-418": 1,
+  "http-521": 1,
+  "ERR_CERT_DATE_INVALID": 1,
+  "ERR_ADDRESS_UNREACHABLE": 1,
+  "http-451": 1,
+  "http-400": 1,
+  "http-401": 1,
+  "http-530": 1
+ },
+ "groups": {
+  "English pages": {
+   "controls": 2837,
+   "sites": 373,
+   "notDrawn": 178,
+   "words, always guessing": {
+    "controls": 2016,
+    "spoke": 2016,
+    "right": 1723,
+    "strict": 1710,
+    "range95": [
+     0.8386030247749197,
+     0.8693732838623516
+    ],
+    "strictRange95": [
+     0.8318897518485672,
+     0.8632142602680265
+    ],
+    "coverage": 1
+   },
+   "words alone": {
+    "controls": 2837,
+    "spoke": 1351,
+    "right": 1309,
+    "strict": 1303,
+    "range95": [
+     0.9582455035665026,
+     0.9769191680821978
+    ],
+    "strictRange95": [
+     0.9532090800252845,
+     0.9730984676614708
+    ],
+    "coverage": 0.4762072611913994
+   },
+   "drawing alone": {
+    "controls": 2837,
+    "spoke": 453,
+    "right": 446,
+    "strict": 446,
+    "range95": [
+     0.9684505972930102,
+     0.9924951659649768
+    ],
+    "strictRange95": [
+     0.9684505972930102,
+     0.9924951659649768
+    ],
+    "coverage": 0.15967571378216425
+   },
+   "both together": {
+    "controls": 2837,
+    "spoke": 1633,
+    "right": 1601,
+    "strict": 1594,
+    "range95": [
+     0.9724678113239792,
+     0.9860855392262511
+    ],
+    "strictRange95": [
+     0.9675194326762776,
+     0.9824808605714013
+    ],
+    "coverage": 0.5756080366584421
+   }
+  },
+  "English pages, no social links": {
+   "controls": 1894,
+   "sites": 354,
+   "notDrawn": 56,
+   "words, always guessing": {
+    "controls": 1073,
+    "spoke": 1073,
+    "right": 804,
+    "strict": 795,
+    "range95": [
+     0.7225092066644709,
+     0.7743140958528167
+    ],
+    "strictRange95": [
+     0.7138708105239653,
+     0.7662369416282546
+    ],
+    "coverage": 1
+   },
+   "words alone": {
+    "controls": 1894,
+    "spoke": 412,
+    "right": 393,
+    "strict": 391,
+    "range95": [
+     0.9291000505426728,
+     0.9702808675761495
+    ],
+    "strictRange95": [
+     0.9233383670956515,
+     0.966423503770563
+    ],
+    "coverage": 0.21752903907074975
+   },
+   "drawing alone": {
+    "controls": 1894,
+    "spoke": 452,
+    "right": 445,
+    "strict": 445,
+    "range95": [
+     0.9683815695669211,
+     0.9924785186742576
+    ],
+    "strictRange95": [
+     0.9683815695669211,
+     0.9924785186742576
+    ],
+    "coverage": 0.23864836325237593
+   },
+   "both together": {
+    "controls": 1894,
+    "spoke": 697,
+    "right": 687,
+    "strict": 684,
+    "range95": [
+     0.9737928466307726,
+     0.9921886247887322
+    ],
+    "strictRange95": [
+     0.9683520577117902,
+     0.9890682780673644
+    ],
+    "coverage": 0.36800422386483633
+   }
+  },
+  "English pages, code gives no words": {
+   "controls": 821,
+   "sites": 208,
+   "notDrawn": 0,
+   "words, always guessing": {
+    "controls": 0,
+    "spoke": 0,
+    "right": 0,
+    "strict": 0,
+    "range95": [
+     0,
+     1
+    ],
+    "strictRange95": [
+     0,
+     1
+    ],
+    "coverage": null
+   },
+   "words alone": {
+    "controls": 821,
+    "spoke": 0,
+    "right": 0,
+    "strict": 0,
+    "range95": [
+     0,
+     1
+    ],
+    "strictRange95": [
+     0,
+     1
+    ],
+    "coverage": 0
+   },
+   "drawing alone": {
+    "controls": 821,
+    "spoke": 97,
+    "right": 97,
+    "strict": 97,
+    "range95": [
+     0.9619046107955446,
+     0.9999999999999998
+    ],
+    "strictRange95": [
+     0.9619046107955446,
+     0.9999999999999998
+    ],
+    "coverage": 0.11814859926918392
+   },
+   "both together": {
+    "controls": 821,
+    "spoke": 51,
+    "right": 51,
+    "strict": 51,
+    "range95": [
+     0.9299509861127317,
+     0.9999999999999998
+    ],
+    "strictRange95": [
+     0.9299509861127317,
+     0.9999999999999998
+    ],
+    "coverage": 0.06211936662606577
+   }
+  },
+  "desktop size, English": {
+   "controls": 1949,
+   "sites": 254,
+   "notDrawn": 117,
+   "words, always guessing": {
+    "controls": 1396,
+    "spoke": 1396,
+    "right": 1181,
+    "strict": 1170,
+    "range95": [
+     0.8261059178642395,
+     0.86397215954109
+    ],
+    "strictRange95": [
+     0.8178622194542803,
+     0.8564997940763934
+    ],
+    "coverage": 1
+   },
+   "words alone": {
+    "controls": 1949,
+    "spoke": 926,
+    "right": 894,
+    "strict": 888,
+    "range95": [
+     0.9516229313571625,
+     0.9754166848527381
+    ],
+    "strictRange95": [
+     0.9441760330673512,
+     0.9699581592509963
+    ],
+    "coverage": 0.4751154438173422
+   },
+   "drawing alone": {
+    "controls": 1949,
+    "spoke": 297,
+    "right": 294,
+    "strict": 294,
+    "range95": [
+     0.9707274640672553,
+     0.9965589750422296
+    ],
+    "strictRange95": [
+     0.9707274640672553,
+     0.9965589750422296
+    ],
+    "coverage": 0.15238583889173934
+   },
+   "both together": {
+    "controls": 1949,
+    "spoke": 1114,
+    "right": 1092,
+    "strict": 1086,
+    "range95": [
+     0.9702791058286158,
+     0.9869227016546626
+    ],
+    "strictRange95": [
+     0.9639129862081446,
+     0.9825538477332653
+    ],
+    "coverage": 0.5715751667521806
+   }
+  },
+  "phone size, English": {
+   "controls": 888,
+   "sites": 119,
+   "notDrawn": 61,
+   "words, always guessing": {
+    "controls": 620,
+    "spoke": 620,
+    "right": 542,
+    "strict": 540,
+    "range95": [
+     0.8457634520104468,
+     0.8980150969032518
+    ],
+    "strictRange95": [
+     0.8422774684745856,
+     0.8950891963967536
+    ],
+    "coverage": 1
+   },
+   "words alone": {
+    "controls": 888,
+    "spoke": 425,
+    "right": 415,
+    "strict": 415,
+    "range95": [
+     0.9572344551948802,
+     0.9871701921154553
+    ],
+    "strictRange95": [
+     0.9572344551948802,
+     0.9871701921154553
+    ],
+    "coverage": 0.4786036036036036
+   },
+   "drawing alone": {
+    "controls": 888,
+    "spoke": 156,
+    "right": 152,
+    "strict": 152,
+    "range95": [
+     0.9359319615454906,
+     0.9899846959454254
+    ],
+    "strictRange95": [
+     0.9359319615454906,
+     0.9899846959454254
+    ],
+    "coverage": 0.17567567567567569
+   },
+   "both together": {
+    "controls": 888,
+    "spoke": 519,
+    "right": 509,
+    "strict": 508,
+    "range95": [
+     0.9648987675029564,
+     0.9895011884301599
+    ],
+    "strictRange95": [
+     0.9624497421181645,
+     0.9881249634905706
+    ],
+    "coverage": 0.5844594594594594
+   }
+  },
+  "English pages, each page once and none that an older site led to": {
+   "controls": 2766,
+   "sites": 358,
+   "notDrawn": 178,
+   "words, always guessing": {
+    "controls": 1992,
+    "spoke": 1992,
+    "right": 1700,
+    "strict": 1687,
+    "range95": [
+     0.8372010774306278,
+     0.8682657291536222
+    ],
+    "strictRange95": [
+     0.8304074278977829,
+     0.8620322927694284
+    ],
+    "coverage": 1
+   },
+   "words alone": {
+    "controls": 2766,
+    "spoke": 1335,
+    "right": 1293,
+    "strict": 1287,
+    "range95": [
+     0.9577482860032828,
+     0.9766415626539445
+    ],
+    "strictRange95": [
+     0.9526520757100018,
+     0.9727748007778516
+    ],
+    "coverage": 0.482646420824295
+   },
+   "drawing alone": {
+    "controls": 2766,
+    "spoke": 445,
+    "right": 438,
+    "strict": 438,
+    "range95": [
+     0.9678897867449645,
+     0.9923598870820605
+    ],
+    "strictRange95": [
+     0.9678897867449645,
+     0.9923598870820605
+    ],
+    "coverage": 0.160882140274765
+   },
+   "both together": {
+    "controls": 2766,
+    "spoke": 1611,
+    "right": 1579,
+    "strict": 1572,
+    "range95": [
+     0.9720936370367043,
+     0.9858950598113334
+    ],
+    "strictRange95": [
+     0.9670781652205692,
+     0.9822409506605178
+    ],
+    "coverage": 0.5824295010845987
+   }
+  },
+  "other languages": {
+   "controls": 1568,
+   "sites": 198,
+   "notDrawn": 140,
+   "words, always guessing": {
+    "controls": 976,
+    "spoke": 976,
+    "right": 561,
+    "strict": 554,
+    "range95": [
+     0.5435452359707235,
+     0.6054584397254298
+    ],
+    "strictRange95": [
+     0.5363368622152764,
+     0.5983787897839855
+    ],
+    "coverage": 1
+   },
+   "words alone": {
+    "controls": 1568,
+    "spoke": 600,
+    "right": 468,
+    "strict": 464,
+    "range95": [
+     0.745129673551273,
+     0.8113076437849291
+    ],
+    "strictRange95": [
+     0.7381549058447404,
+     0.8050339039358378
+    ],
+    "coverage": 0.3826530612244898
+   },
+   "drawing alone": {
+    "controls": 1568,
+    "spoke": 226,
+    "right": 87,
+    "strict": 87,
+    "range95": [
+     0.3239420367555365,
+     0.4498151943114243
+    ],
+    "strictRange95": [
+     0.3239420367555365,
+     0.4498151943114243
+    ],
+    "coverage": 0.1441326530612245
+   },
+   "both together": {
+    "controls": 1568,
+    "spoke": 684,
+    "right": 499,
+    "strict": 496,
+    "range95": [
+     0.6950290134474387,
+     0.7614714366561897
+    ],
+    "strictRange95": [
+     0.6905012680689879,
+     0.7572762434976285
+    ],
+    "coverage": 0.4362244897959184
+   }
+  }
+ },
+ "browser": {
+  "leftAlone": 254,
+  "ignoredNamed": 196,
+  "missedName": 6
+ },
+ "over": 1650,
+ "neither": 710,
+ "goal": {
+  "need": 1552,
+  "reached": true,
+  "strictReached": true
+ },
+ "asVersion1": {
+  "controls": 2857,
+  "spoke": 1647,
+  "right": 1615,
+  "strict": 1608,
+  "range95": [
+   0.9727007422311661,
+   0.986204097579025
+  ],
+  "strictRange95": [
+   0.9677941325862679,
+   0.9826301843197272
+  ],
+  "coverage": 0.5764788239411971
+ },
+ "siteAverageStrict": 0.9679203869047621,
+ "unnamed": {
+  "controls": 531,
+  "named": 233
+ },
+ "pages": {
+  "visible": 76872,
+  "unnamed": 3042,
+  "withUnnamed": 279,
+  "closed": 7,
+  "frames": 1739
+ },
+ "text": [
+  "sealed sites: 1300 tried, 740 opened, 560 skipped (refused, no address, filtered or too slow)",
+  "the browser ignored 196 controls that our reader gave a name and did not tell the name of 0: counted here, not scored. We saw a name that Chrome did not 254 times (left alone) and missed one 6 times",
+  "left out because they could be neither drawn nor read: 710 of 5115; not saved because a page had more than 120: 1650",
+  "\nEnglish pages: 2837 controls on 373 sites, 178 could not be drawn",
+  "  words, always guessing             right  85.5% (1723 of 2016, range 83.9 to 86.9), strict  84.8% (1710, range 83.2 to 86.3), speaks 100.0%",
+  "  words alone                        right  96.9% (1309 of 1351, range 95.8 to 97.7), strict  96.4% (1303, range 95.3 to 97.3), speaks 47.6%",
+  "  drawing alone                      right  98.5% (446 of 453, range 96.8 to 99.2), strict  98.5% (446, range 96.8 to 99.2), speaks 16.0%",
+  "  both together                      right  98.0% (1601 of 1633, range 97.2 to 98.6), strict  97.6% (1594, range 96.8 to 98.2), speaks 57.6%",
+  "\nEnglish pages, no social links: 1894 controls on 354 sites, 56 could not be drawn",
+  "  words, always guessing             right  74.9% (804 of 1073, range 72.3 to 77.4), strict  74.1% (795, range 71.4 to 76.6), speaks 100.0%",
+  "  words alone                        right  95.4% (393 of 412, range 92.9 to 97.0), strict  94.9% (391, range 92.3 to 96.6), speaks 21.8%",
+  "  drawing alone                      right  98.5% (445 of 452, range 96.8 to 99.2), strict  98.5% (445, range 96.8 to 99.2), speaks 23.9%",
+  "  both together                      right  98.6% (687 of 697, range 97.4 to 99.2), strict  98.1% (684, range 96.8 to 98.9), speaks 36.8%",
+  "\nEnglish pages, code gives no words: 821 controls on 208 sites, 0 could not be drawn",
+  "  words, always guessing             right      - (0 of 0, range 0.0 to 100.0), strict      - (0, range 0.0 to 100.0), speaks -",
+  "  words alone                        right      - (0 of 0, range 0.0 to 100.0), strict      - (0, range 0.0 to 100.0), speaks 0.0%",
+  "  drawing alone                      right 100.0% (97 of 97, range 96.2 to 100.0), strict 100.0% (97, range 96.2 to 100.0), speaks 11.8%",
+  "  both together                      right 100.0% (51 of 51, range 93.0 to 100.0), strict 100.0% (51, range 93.0 to 100.0), speaks 6.2%",
+  "\ndesktop size, English: 1949 controls on 254 sites, 117 could not be drawn",
+  "  words, always guessing             right  84.6% (1181 of 1396, range 82.6 to 86.4), strict  83.8% (1170, range 81.8 to 85.6), speaks 100.0%",
+  "  words alone                        right  96.5% (894 of 926, range 95.2 to 97.5), strict  95.9% (888, range 94.4 to 97.0), speaks 47.5%",
+  "  drawing alone                      right  99.0% (294 of 297, range 97.1 to 99.7), strict  99.0% (294, range 97.1 to 99.7), speaks 15.2%",
+  "  both together                      right  98.0% (1092 of 1114, range 97.0 to 98.7), strict  97.5% (1086, range 96.4 to 98.3), speaks 57.2%",
+  "\nphone size, English: 888 controls on 119 sites, 61 could not be drawn",
+  "  words, always guessing             right  87.4% (542 of 620, range 84.6 to 89.8), strict  87.1% (540, range 84.2 to 89.5), speaks 100.0%",
+  "  words alone                        right  97.6% (415 of 425, range 95.7 to 98.7), strict  97.6% (415, range 95.7 to 98.7), speaks 47.9%",
+  "  drawing alone                      right  97.4% (152 of 156, range 93.6 to 99.0), strict  97.4% (152, range 93.6 to 99.0), speaks 17.6%",
+  "  both together                      right  98.1% (509 of 519, range 96.5 to 99.0), strict  97.9% (508, range 96.2 to 98.8), speaks 58.4%",
+  "\nEnglish pages, each page once and none that an older site led to: 2766 controls on 358 sites, 178 could not be drawn",
+  "  words, always guessing             right  85.3% (1700 of 1992, range 83.7 to 86.8), strict  84.7% (1687, range 83.0 to 86.2), speaks 100.0%",
+  "  words alone                        right  96.9% (1293 of 1335, range 95.8 to 97.7), strict  96.4% (1287, range 95.3 to 97.3), speaks 48.3%",
+  "  drawing alone                      right  98.4% (438 of 445, range 96.8 to 99.2), strict  98.4% (438, range 96.8 to 99.2), speaks 16.1%",
+  "  both together                      right  98.0% (1579 of 1611, range 97.2 to 98.6), strict  97.6% (1572, range 96.7 to 98.2), speaks 58.2%",
+  "\nother languages: 1568 controls on 198 sites, 140 could not be drawn",
+  "  words, always guessing             right  57.5% (561 of 976, range 54.4 to 60.5), strict  56.8% (554, range 53.6 to 59.8), speaks 100.0%",
+  "  words alone                        right  78.0% (468 of 600, range 74.5 to 81.1), strict  77.3% (464, range 73.8 to 80.5), speaks 38.3%",
+  "  drawing alone                      right  38.5% (87 of 226, range 32.4 to 45.0), strict  38.5% (87, range 32.4 to 45.0), speaks 14.4%",
+  "  both together                      right  73.0% (499 of 684, range 69.5 to 76.1), strict  72.5% (496, range 69.1 to 75.7), speaks 43.6%",
+  "\nGOAL 95% right = 1552 of 1633: first rule 1601 REACHED, strict reading 1594 REACHED",
+  "  counted as in version 1 *          right  98.1% (1615 of 1647, range 97.3 to 98.6), strict  97.6% (1608, range 96.8 to 98.3), speaks 57.6%",
+  "  * names that Chrome ignored or did not tell are taken from our own reader, as version 1 did",
+  "\naverage of the English sites where it spoke, strict: 96.8% right (320 sites)",
+  "names given, strict: X (Twitter) 161/164, Facebook 155/159, YouTube 147/153, LinkedIn 132/138, Instagram 131/134, Previous 128/129, Search 101/103, Home 83/86, Next 82/84, Close 70/70, Menu 53/53, TikTok 47/48, Bookmark 42/42, GitHub 25/25, Download 24/24, Favorite 23/23, Pause 17/17, Share on ... 14/14, Bluesky 12/12, Google Play 12/12, Shopping cart 12/12, Pinterest 11/11, App Store 9/10, Discord 10/10, Reddit 8/8, Play 7/7, Telegram 6/6, Accessibility 6/6, Account 5/6, Show 6/6, Snapchat 5/6, Flickr 5/5, Threads 5/5, WhatsApp 4/5, Email 5/5, Chat 3/3, Mastodon 3/3, Light mode 3/3, RSS feed 3/3, Support 2/2",
+  "\ncontrols with no name on these pages, counted by our own name reader: 3042 of 76872 visible buttons and links, on 279 of 740 pages",
+  "unnamed small pictures in English pages: 531, now named: 233 (43.9%)"
+ ]
+}

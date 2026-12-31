@@ -1,0 +1,44 @@
+{
+ "controls": 210,
+ "sites": 124,
+ "withAnswer": 150,
+ "words alone": {
+  "spoke": 82,
+  "right": 81,
+  "range95": [
+   0.9341050148733268,
+   0.9978440634290349
+  ],
+  "named": 0.54,
+  "withoutSocial": {
+   "spoke": 14,
+   "right": 13
+  }
+ },
+ "drawing alone": {
+  "spoke": 11,
+  "right": 11,
+  "range95": [
+   0.7411599827511859,
+   1
+  ],
+  "named": 0.07333333333333333,
+  "withoutSocial": {
+   "spoke": 11,
+   "right": 11
+  }
+ },
+ "both together": {
+  "spoke": 113,
+  "right": 109,
+  "range95": [
+   0.9125024891789997,
+   0.9861500455346639
+  ],
+  "named": 0.7266666666666667,
+  "withoutSocial": {
+   "spoke": 45,
+   "right": 41
+  }
+ }
+}
